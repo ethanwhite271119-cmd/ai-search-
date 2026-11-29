@@ -1,0 +1,8 @@
+{
+  "name": "AI Search",
+  "description": "Ask any question and receive instant, well-structured text and voice answers with AI Search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
